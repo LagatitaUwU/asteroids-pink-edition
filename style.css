@@ -1,0 +1,51 @@
+body{
+    margin:0;
+    background: radial-gradient(circle at top, #1a0011 0%, #000000 55%);
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    min-height:100vh;
+    font-family: "Trebuchet MS", Arial, sans-serif;
+    color:#ffd1ea;
+}
+
+.contenedor-juego{
+    text-align:center;
+    width:100%;
+}
+
+h1{
+    margin:0 0 12px 0;
+    font-size:56px;
+    font-weight:800;
+    letter-spacing:1px;
+    color:#ff6ec7;
+    text-shadow:
+        0 0 8px #ff6ec7,
+        0 0 18px #ff4db8,
+        0 0 30px #ff1493;
+}
+
+.subtitulo{
+    margin:0 0 18px 0;
+    font-size:26px;
+    color:#ffd1ea;
+    text-shadow:0 0 8px rgba(255,110,199,0.6);
+}
+
+canvas{
+    display:block;
+    margin:0 auto;
+    background:black;
+    border:3px solid #ff6ec7;
+    box-shadow:
+        0 0 12px #ff6ec7,
+        0 0 30px rgba(255,110,199,0.9);
+}
+
+.controles{
+    margin-top:16px;
+    font-size:28px;
+    color:#ffc2e2;
+    text-shadow:0 0 8px rgba(255,110,199,0.5);
+}
